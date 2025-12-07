@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="dashboard-container">
+    <div class="dashboard-header">
+        <h1>Dashboard</h1>
+        <p>You are logged in as <strong>{{ current_user.username }}</strong></p>
+    </div>
+    <div class="dashboard-content">
+        <p>This is a protected page. Only authenticated users can see this.</p>
+        <a href="{{ url_for('logout') }}" class="btn-secondary">Logout</a>
+    </div>
+</div>
+{% endblock %}
